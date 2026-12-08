@@ -9,27 +9,27 @@
     gtag('js', new Date());
     gtag('config', 'G-4EVP3WK9LR');
   </script>
-  
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- Primary Title & Description -->
-  <title>Curriculum Vitae | Nessa Vahedian</title>
-  <meta name="description" content="Curriculum Vitae and professional experience for Nessa Vahedian Khezerlou." />
+  <title>Curriculum Vitae | Nessa Vahedian Khezerlou</title>
+  <meta name="description" content="Curriculum vitae and professional experience for Nessa Vahedian Khezerlou, instruction librarian and learning designer." />
   <link rel="canonical" href="https://nessavahedian.net/cv.html" />
 
   <!-- Open Graph / Facebook / LinkedIn -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nessavahedian.net/cv.html" />
-  <meta property="og:title" content="Curriculum Vitae | Nessa Vahedian" />
-  <meta property="og:description" content="Curriculum Vitae and professional experience for Nessa Vahedian Khezerlou." />
+  <meta property="og:title" content="Curriculum Vitae | Nessa Vahedian Khezerlou" />
+  <meta property="og:description" content="Curriculum vitae and professional experience for Nessa Vahedian Khezerlou." />
   <meta property="og:image" content="https://nessavahedian.net/assets/preview-image.png" />
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://nessavahedian.net/cv.html" />
-  <meta name="twitter:title" content="Curriculum Vitae | Nessa Vahedian" />
-  <meta name="twitter:description" content="Curriculum Vitae and professional experience for Nessa Vahedian Khezerlou." />
+  <meta name="twitter:title" content="Curriculum Vitae | Nessa Vahedian Khezerlou" />
+  <meta name="twitter:description" content="Curriculum vitae and professional experience for Nessa Vahedian Khezerlou." />
   <meta name="twitter:image" content="https://nessavahedian.net/assets/preview-image.png" />
 
   <script type="application/ld+json">
@@ -37,12 +37,13 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Nessa Vahedian Khezerlou",
+    "alternateName": "Nessa Vahedian",
     "url": "https://nessavahedian.net",
     "sameAs": [
       "https://www.linkedin.com/in/nessavahedian/"
     ],
-    "jobTitle": "Librarian & Educator",
-    "knowsAbout": ["Information Literacy", "Instructional Design", "AI Literacy"]
+    "jobTitle": "Instruction Librarian & Learning Designer",
+    "knowsAbout": ["Instructional Design", "Information Literacy", "AI Literacy", "E-Learning Development", "Active Learning"]
   }
   </script>
 
@@ -53,7 +54,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   /* Self-hosted fonts: upload the fonts folder next to this file.
-     Market Deco sets your name; Breamcatcher sets the headings, route stops, and drop cap. */
+     Market Deco sets your name; Breamcatcher sets the headings. */
   @font-face {
     font-family: "Market Deco";
     src: url("fonts/market-deco.woff2") format("woff2"),
@@ -71,17 +72,15 @@
     font-display: swap;
   }
   :root {
-    --night:     #11161c;   /* station at night */
-    --night-2:   #182029;   /* panel */
-    --night-3:   #212b36;   /* raised panel */
-    --cream:     #e8dec7;   /* lamplit paper */
+    --night:     #11161c;
+    --night-2:   #182029;
+    --night-3:   #212b36;
+    --cream:     #e8dec7;
     --cream-soft:#aea38b;
-    --brass:     #c39a58;   /* fittings */
+    --brass:     #c39a58;
     --brass-lt:  #e0bd7e;
     --rule:      rgba(195,154,88,0.28);
-
     --oxblood:   #7a2a30;
-    --forest:    #2f5444;
   }
 
   * { box-sizing: border-box; }
@@ -111,7 +110,7 @@
     font-weight: 500;
   }
 
-  /* ================= STATION SIGN (slim header for interior pages) ================= */
+  /* ================= SLIM HEADER (brass plaque with your name) ================= */
   .station-sign {
     background: var(--night);
     padding: 1.6rem 1.5rem 0.4rem;
@@ -132,7 +131,6 @@
     padding: 1rem 1.8rem;
   }
 
-  /* brass rivets at the four corners */
   .station-sign-inner::before {
     content: "";
     position: absolute;
@@ -145,11 +143,6 @@
       radial-gradient(circle, var(--brass) 0 2px, transparent 2.5px) bottom right/ 8px 8px no-repeat;
   }
 
-  .station-sign .motto {
-    font-size: 0.7rem;
-    color: var(--brass);
-  }
-
   .station-sign .name {
     font-size: 1.5rem;
     line-height: 1.15;
@@ -157,95 +150,39 @@
     text-decoration: none;
   }
 
-  /* ================= ROUTE NAV (a transit line with four stops) ================= */
-  .route {
-    background: var(--night);
-    padding: 2.2rem 1.5rem 2.6rem;
-  }
-
-  .route-inner {
-    max-width: 720px;
-    margin: 0 auto;
-  }
-
-  .route-heading {
-    text-align: center;
-    font-size: 0.7rem;
+  .station-sign .role {
+    font-size: 0.66rem;
     color: var(--brass);
-    margin-bottom: 1.4rem;
   }
 
-  .route-list {
+  /* ================= NAV (matches the homepage) ================= */
+  .site-nav {
+    background: var(--night);
+    padding: 1.6rem 1.5rem;
+  }
+
+  .site-nav ul {
     list-style: none;
-    margin: 0;
+    margin: 0 auto;
     padding: 0;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    position: relative;
-  }
-
-  /* the track, running from the first stop to the last */
-  .route-list::before {
-    content: "";
-    position: absolute;
-    top: 9px;
-    left: 12.5%;
-    right: 12.5%;
-    height: 4px;
-    background: var(--oxblood);
-    border-top: 1px solid rgba(255,255,255,0.06);
-  }
-
-  .route-list li { position: relative; text-align: center; }
-
-  .route-list a {
+    max-width: 720px;
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.7rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem 2.4rem;
+    font-size: 0.74rem;
+  }
+
+  .site-nav a {
     text-decoration: none;
     color: var(--cream-soft);
+    padding-bottom: 0.25rem;
+    border-bottom: 1px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
   }
 
-  .route-list .stop {
-    width: 22px;
-    height: 22px;
-    border-radius: 50%;
-    background: var(--night);
-    border: 4px solid var(--cream-soft);
-    position: relative;
-    z-index: 1;
-    transition: border-color 0.2s ease;
-  }
-
-  .route-list .label {
-    font-family: "Breamcatcher", Georgia, serif;
-    font-weight: 400;
-    font-size: 1rem;
-    line-height: 1.25;
-  }
-
-  .route-list .num {
-    display: block;
-    font-family: "Jost", "Futura", "Century Gothic", sans-serif;
-    font-size: 0.66rem;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: var(--brass);
-    margin-top: 0.2rem;
-  }
-
-  .route-list a:hover { color: var(--cream); }
-  .route-list a:hover .stop { border-color: var(--brass-lt); }
-
-  /* you are here: the stop lights up in brass */
-  .route-list a.current { color: var(--cream); }
-
-  .route-list a.current .stop {
-    background: var(--brass-lt);
-    border-color: var(--brass);
-    box-shadow: 0 0 0 4px var(--night), 0 0 0 5px var(--brass), 0 0 14px rgba(224,189,126,0.5);
-  }
+  .site-nav a:hover { color: var(--cream); border-bottom-color: var(--rule); }
+  .site-nav a[aria-current="page"] { color: var(--brass-lt); border-bottom-color: var(--brass); }
 
   /* ================= PAGE CONTENT ================= */
   main {
@@ -254,26 +191,6 @@
     background: var(--night-2);
     border-top: 3px double var(--brass);
     padding: 3.6rem 2.6rem 1.2rem;
-  }
-
-  .folio {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    font-size: 0.68rem;
-    color: var(--brass);
-    margin-bottom: 0.5rem;
-  }
-
-  /* sections are separated by a short length of track: two brass rails over wooden ties */
-  .track {
-    height: 16px;
-    margin: 3.2rem 0;
-    background:
-      linear-gradient(var(--brass), var(--brass)) 0 3px / 100% 2px no-repeat,
-      linear-gradient(var(--brass), var(--brass)) 0 11px / 100% 2px no-repeat,
-      repeating-linear-gradient(90deg, #4a3a28 0 6px, transparent 6px 22px) 0 0 / 100% 16px no-repeat;
-    opacity: 0.75;
   }
 
   section h2 {
@@ -285,27 +202,7 @@
     color: var(--cream);
   }
 
-  .drop-cap::first-letter {
-    font-family: "Breamcatcher", Georgia, serif;
-    font-weight: 400;
-    font-size: 4.2rem;
-    line-height: 0.75;
-    float: left;
-    padding: 0.08em 0.1em 0 0;
-    color: var(--brass-lt);
-  }
-
   section p { margin: 0 0 1.15rem; }
-
-  /* in-text links: gold with an underline */
-  section p a {
-    color: var(--brass-lt);
-    text-decoration: underline;
-    text-decoration-color: var(--brass);
-    text-underline-offset: 3px;
-  }
-
-  section p a:hover { color: var(--cream); }
 
   footer {
     max-width: 700px;
@@ -314,22 +211,32 @@
     text-align: center;
     font-size: 0.66rem;
     color: var(--cream-soft);
-    padding: 2.4rem 1.5rem 2.8rem;
+    padding: 2rem 1.5rem 2.4rem;
   }
 
-  footer .all-aboard {
-    display: block;
-    margin-top: 0.5rem;
-    color: var(--brass);
-    letter-spacing: 0.4em;
-  }
-
-  /* sections separated by a dashed rail rule */
   section + section {
     margin-top: 3rem;
     padding-top: 2.6rem;
     border-top: 1px dashed var(--rule);
   }
+
+  /* ================= DOWNLOADS ================= */
+  /* small text line at the top of the page */
+  .downloads {
+    margin: -1.6rem 0 2.4rem;
+    text-align: right;
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+    color: var(--cream-soft);
+  }
+
+  .downloads a {
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+    margin: 0 0.2rem;
+  }
+
+  .downloads a:hover { color: var(--brass-lt); border-bottom-color: var(--brass); }
 
   /* ================= CV-SPECIFIC ENTRIES ================= */
   .entry { margin-bottom: 2.2rem; }
@@ -342,13 +249,6 @@
     line-height: 1.35;
     margin: 0 0 0.2rem;
     color: var(--cream);
-  }
-
-  .entry h3 .aside {
-    font-style: italic;
-    font-weight: 400;
-    font-size: 0.98rem;
-    color: var(--cream-soft);
   }
 
   .entry .meta {
@@ -395,7 +295,6 @@
 
   .subhead:first-of-type { margin-top: 0; }
 
-  /* links inside CV entries */
   .cv-list a, .cv-num a {
     color: var(--brass-lt);
     text-decoration: underline;
@@ -404,7 +303,6 @@
   }
   .cv-list a:hover, .cv-num a:hover { color: var(--cream); }
 
-  /* numbered lists for publications and presentations */
   .cv-num {
     list-style: none;
     counter-reset: cvnum;
@@ -435,23 +333,13 @@
 
   @media (max-width: 640px) {
     .station-sign-inner { flex-direction: column; text-align: center; gap: 0.35rem; padding: 1rem 1.2rem; }
-
-    /* the line turns vertical on small screens */
-    .route-inner { max-width: 300px; }
-    .route-list { grid-template-columns: 1fr; gap: 1.1rem; }
-    .route-list::before {
-      top: 11px; bottom: 11px;
-      left: 9px; right: auto;
-      width: 4px; height: auto;
-    }
-    .route-list li { text-align: left; }
-    .route-list a { flex-direction: row; gap: 1rem; }
-    .route-list .num { display: inline; margin: 0 0 0 0.5rem; }
+    .site-nav ul { gap: 0.6rem 1.6rem; }
   }
 
   @media (max-width: 560px) {
     main { padding: 2.8rem 1.4rem 1rem; }
     footer { margin-bottom: 0; }
+    .downloads { margin-top: -1rem; text-align: left; }
   }
 </style>
 </head>
@@ -460,43 +348,48 @@
   <header class="station-sign">
     <div class="station-sign-inner">
       <a class="name display" href="index.html">Nessa Vahedian Khezerlou</a>
+      <span class="role sign">Instruction Librarian &amp; Learning Designer</span>
     </div>
   </header>
 
-  <nav class="route" aria-label="Site navigation">
-    <div class="route-inner">
-      <div class="route-heading sign">Route &middot; All Stops</div>
-      <ol class="route-list">
-        <li><a href="index.html"><span class="stop"></span><span class="label">Home<span class="num">i</span></span></a></li>
-        <li><a class="current" href="cv.html" aria-current="page"><span class="stop"></span><span class="label">Curriculum Vitae<span class="num">ii</span></span></a></li>
-        <li><a href="portfolio.html"><span class="stop"></span><span class="label">Portfolio<span class="num">iii</span></span></a></li>
-        <li><a href="chatbot.html"><span class="stop"></span><span class="label">Behind the Chatbot<span class="num">iv</span></span></a></li>
-      </ol>
-    </div>
+  <nav class="site-nav sign" aria-label="Site navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="cv.html" aria-current="page">Curriculum Vitae</a></li>
+      <li><a href="chatbot.html">Behind the Chatbot</a></li>
+    </ul>
   </nav>
 
   <main>
 
+    <!-- Upload both PDFs next to this file with exactly these names, or update the hrefs. -->
+    <p class="downloads sign">
+      Download PDF:
+      <a href="Nessa-Vahedian-Khezerlou-Academic-CV.pdf" target="_blank" rel="noopener">Academic Librarian CV</a>
+      <span aria-hidden="true">&middot;</span>
+      <a href="Nessa-Vahedian-Khezerlou-ID-Resume.pdf" target="_blank" rel="noopener">Instructional Design Resume</a>
+    </p>
+
     <section>
-      <div class="folio sign"><span>Stop ii</span><span>Curriculum Vitae</span></div>
       <h2>Education</h2>
 
       <div class="entry">
-        <h3>Master of Science in Education (M.S. Ed.), Instructional Technology</h3>
+        <h3>Master of Science in Education (M.S.Ed.), Instructional Technology</h3>
         <div class="meta">Northern Illinois University, DeKalb, IL &middot; Expected 2028</div>
       </div>
 
       <div class="entry">
         <h3>Master of Library and Information Science (MLIS)</h3>
         <div class="meta">University of Wisconsin–Madison, WI &middot; 2022</div>
-        <p>Selected coursework: Information Services Management; Information: Organization and Search; Research and Assessment; Reading Interests of Adults; Metadata Standards and XML</p>
+        <p>Selected coursework: Information Services Management; Information: Organization and Search; Research and Assessment; Reading Interests of Adults; Metadata Standards and XML; Code and Power</p>
       </div>
 
       <div class="entry">
         <h3>Bachelor of Liberal Studies (BLS)</h3>
         <div class="meta">University of Iowa, Iowa City, IA &middot; 2016</div>
         <p>Coursework in Spanish, linguistics, and global literatures, including Creative Writing in Spanish, Spanish American Short Story, Sociolinguistics, and Introduction to Linguistics</p>
-        <p>Post-baccalaureate coursework: SLIS 6411, Detecting and Refuting False Information</p>
+        <p>Post-baccalaureate coursework: Detecting and Refuting False Information</p>
       </div>
 
     </section>
@@ -506,7 +399,7 @@
 
       <div class="entry">
         <h3>Adjunct Reference &amp; Instruction Librarian</h3>
-        <div class="meta">Joliet Junior College, Joliet, IL &middot; September 2023–Present</div>
+        <div class="meta">Joliet Junior College, Joliet, IL &middot; Part-time &middot; September 2023–Present</div>
         <ul class="cv-list">
           <li>Teach 10–25 course-integrated information literacy sessions per semester across first-year, multilingual/ELL, dual credit, Honors, and STEM courses</li>
           <li>Built a recurring three-session sequence with English faculty, moving from source evaluation and lateral reading to AI literacy and database research</li>
@@ -514,7 +407,7 @@
           <li>Develop dual credit information literacy curriculum serving 120+ students annually; trained 40+ partner high school instructors</li>
           <li>Create asynchronous tutorials and modules in Niche Academy and LibGuides, including the library's second most-used learning object</li>
           <li>Provide reference via desk, chat, and virtual consultation (up to 25 desk and 5–10 chat hours weekly), including Honors capstone support</li>
-          <li>Manage a $2,000 semesterly acquisitions budget and weed the C and G classes using Alma data and Choice reviews; supported the Dewey-to-LC reclassification.</li>
+          <li>Manage a $2,000 semesterly acquisitions budget and weed the C and G classes using Alma data and Choice reviews; supported the Dewey-to-LC reclassification</li>
           <li>Plan outreach programming, including Banned Books Week and National Library Week, with campus and community partners</li>
           <li>Led a data-driven redesign of the library website and LibGuides (10+ pages), establishing content governance workflows and WCAG accessibility review</li>
         </ul>
@@ -522,7 +415,7 @@
 
       <div class="entry">
         <h3>Adjunct Librarian</h3>
-        <div class="meta">College of DuPage, Glen Ellyn, IL &middot; November 2025–Present</div>
+        <div class="meta">College of DuPage, Glen Ellyn, IL &middot; Part-time &middot; November 2025–Present</div>
         <ul class="cv-list">
           <li>Provide reference and research consultations in person and virtually several times weekly, across disciplines including STEM</li>
           <li>Teach active-learning information literacy sessions for composition courses</li>
@@ -539,7 +432,7 @@
 
       <div class="entry">
         <h3>Librarian</h3>
-        <div class="meta">Waubonsee Community College, Sugar Grove, IL &middot; February 2023–September 2023</div>
+        <div class="meta">Waubonsee Community College, Sugar Grove, IL &middot; Part-time &middot; February 2023–September 2023</div>
         <ul class="cv-list">
           <li>Taught information literacy sessions and designed the library component of New Student Orientation for cohorts of 150+</li>
           <li>Weeded and selected materials using usage data; drafted updates to the collection development policy</li>
@@ -549,7 +442,7 @@
 
       <div class="entry">
         <h3>Information Services Librarian</h3>
-        <div class="meta">Aurora University, Aurora, IL &middot; August 2022–February 2023</div>
+        <div class="meta">Aurora University, Aurora, IL &middot; Part-time &middot; August 2022–February 2023</div>
         <ul class="cv-list">
           <li>Provided research consultations for graduate and doctoral students in nursing, social work, and education</li>
           <li>Co-developed course-integrated workshops and created LibGuides</li>
@@ -559,7 +452,7 @@
 
       <div class="entry">
         <h3>Graduate Practicum Student</h3>
-        <div class="meta">Northern Illinois University Libraries, DeKalb, IL &middot; April 2022–August 2022</div>
+        <div class="meta">Northern Illinois University Libraries, DeKalb, IL &middot; Part-time &middot; April 2022–August 2022</div>
         <ul class="cv-list">
           <li>Scripted and recorded video tutorials, supported a collection diversity audit, and built a LibGuide for students with disabilities</li>
         </ul>
@@ -567,7 +460,7 @@
 
       <div class="entry">
         <h3>Research Assistant</h3>
-        <div class="meta">University of Iowa O'Brien Eye Library, Iowa City, IA &middot; April 2019–August 2019</div>
+        <div class="meta">University of Iowa O'Brien Eye Library, Iowa City, IA &middot; Part-time &middot; April 2019–August 2019</div>
         <ul class="cv-list">
           <li>Conducted searches in PubMed, MEDLINE, and Scopus and produced literature reviews and annotated bibliographies supporting faculty publications and grant submissions</li>
         </ul>
@@ -575,7 +468,7 @@
 
       <div class="entry">
         <h3>Library Assistant II (promoted from Page and Library Assistant I)</h3>
-        <div class="meta">North Liberty Community Library, North Liberty, IA &middot; August 2016–April 2019</div>
+        <div class="meta">North Liberty Community Library, North Liberty, IA &middot; Part-time &middot; August 2016–April 2019</div>
         <ul class="cv-list">
           <li>Managed serials acquisitions, copy cataloging, and collection maintenance for magazines, adult nonfiction, and DVDs</li>
           <li>Supervised evening and weekend operations; launched an Emerging Adults book club</li>
@@ -589,10 +482,10 @@
 
       <div class="entry">
         <h3>Contributor, AI Model Evaluation</h3>
-        <div class="meta">Outlier (Remote) &middot; March 2024–2026</div>
+        <div class="meta">Outlier (Remote) &middot; March 2024–August 2025</div>
         <ul class="cv-list">
-          <li>Evaluate large language model outputs for accuracy and reasoning across technical, scientific, and humanities content</li>
-          <li>Fact-check responses against authoritative sources and document hallucinated citations, bias, and logic failures</li>
+          <li>Evaluated large language model outputs for accuracy and reasoning across technical, scientific, and humanities content</li>
+          <li>Fact-checked responses against authoritative sources and documented hallucinated citations, bias, and logic failures</li>
         </ul>
       </div>
 
@@ -616,7 +509,7 @@
       </div>
 
     </section>
-    
+
     <section>
       <h2>Scholarly Work</h2>
 
@@ -638,9 +531,9 @@
         <li>Vahedian Khezerlou, Nessa. &ldquo;Behind the Chatbot: An AI Literacy Flipped Class.&rdquo; ACRL Distance and Online Learning Section Poster Session, virtual, June 2026.</li>
       </ol>
       <div class="subhead">Reviews</div>
-      <ul class="cv-list">
+      <ol class="cv-num">
         <li>Audiobook reviewer, <em>Library Journal</em>, 2023&ndash;present (12 reviews).</li>
-      </ul>
+      </ol>
     </section>
 
     <section>
@@ -675,7 +568,7 @@
 
   </main>
 
-  <footer class="sign">Issued to Nessa Vahedian Khezerlou &middot; MMXXVI<span class="all-aboard">&#10022; All Aboard &#10022;</span></footer>
+  <footer class="sign">&copy; 2026 Nessa Vahedian Khezerlou</footer>
 
 </body>
 </html>

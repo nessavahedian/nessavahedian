@@ -14,35 +14,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- Primary Title & Description -->
-  <title>Nessa Vahedian | Professional Portfolio & Projects</title>
-  <meta name="description" content="Professional portfolio, instructional materials, and projects by Nessa Vahedian." />
+  <title>Nessa Vahedian Khezerlou | Instruction Librarian &amp; Learning Designer</title>
+  <meta name="description" content="Nessa Vahedian Khezerlou, instruction librarian and learning designer. Lessons, self-paced modules, and AI literacy tools that help people find, judge, and use information." />
   <link rel="canonical" href="https://nessavahedian.net/" />
 
   <!-- Open Graph / Facebook / LinkedIn -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nessavahedian.net/" />
-  <meta property="og:title" content="Nessa Vahedian | Professional Portfolio" />
-  <meta property="og:description" content="Explore portfolio projects, instructional design work, and research by Nessa Vahedian." />
+  <meta property="og:title" content="Nessa Vahedian Khezerlou | Instruction Librarian &amp; Learning Designer" />
+  <meta property="og:description" content="Lessons, self-paced modules, and AI literacy tools that help people find, judge, and use information." />
   <meta property="og:image" content="https://nessavahedian.net/assets/preview-image.png" />
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://nessavahedian.net/" />
-  <meta name="twitter:title" content="Nessa Vahedian | Professional Portfolio" />
-  <meta name="twitter:description" content="Explore portfolio projects, instructional design work, and research by Nessa Vahedian." />
+  <meta name="twitter:title" content="Nessa Vahedian Khezerlou | Instruction Librarian &amp; Learning Designer" />
+  <meta name="twitter:description" content="Lessons, self-paced modules, and AI literacy tools that help people find, judge, and use information." />
   <meta name="twitter:image" content="https://nessavahedian.net/assets/preview-image.png" />
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Nessa Vahedian",
+    "name": "Nessa Vahedian Khezerlou",
+    "alternateName": "Nessa Vahedian",
     "url": "https://nessavahedian.net",
     "sameAs": [
       "https://www.linkedin.com/in/nessavahedian/"
     ],
-    "jobTitle": "Librarian & Educator",
-    "knowsAbout": ["Information Literacy", "Instructional Design", "AI Literacy"]
+    "jobTitle": "Instruction Librarian & Learning Designer",
+    "knowsAbout": ["Instructional Design", "Information Literacy", "AI Literacy", "E-Learning Development", "Active Learning"]
   }
   </script>
 
@@ -53,7 +54,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   /* Self-hosted fonts: upload the fonts folder next to this file.
-     Market Deco sets your name; Breamcatcher sets the headings, route stops, and drop cap. */
+     Market Deco sets your name; Breamcatcher sets the headings and drop cap. */
   @font-face {
     font-family: "Market Deco";
     src: url("fonts/market-deco.woff2") format("woff2"),
@@ -71,18 +72,15 @@
     font-display: swap;
   }
   :root {
-    --night:     #11161c;   /* station at night */
-    --night-2:   #182029;   /* panel */
-    --night-3:   #212b36;   /* raised panel */
-    --board:     #0b0e12;   /* departure board */
-    --cream:     #e8dec7;   /* lamplit paper */
+    --night:     #11161c;
+    --night-2:   #182029;
+    --night-3:   #212b36;
+    --cream:     #e8dec7;
     --cream-soft:#aea38b;
-    --brass:     #c39a58;   /* fittings */
+    --brass:     #c39a58;
     --brass-lt:  #e0bd7e;
     --rule:      rgba(195,154,88,0.28);
-
     --oxblood:   #7a2a30;
-    --forest:    #2f5444;
   }
 
   * { box-sizing: border-box; }
@@ -112,10 +110,10 @@
     font-weight: 500;
   }
 
-  /* ================= TITLE PAGE (the map at night, title as a brass station plaque) ================= */
+  /* ================= HEADER: map background, brass plaque ================= */
   .titlepage {
     background:
-      linear-gradient(rgba(17,22,28,0.80), rgba(17,22,28,0.92)),
+      linear-gradient(rgba(17,22,28,0.60), rgba(17,22,28,0.82)),
       url("chicago_map.jpg") center 48% / cover no-repeat,
       var(--night);
     padding: 4rem 1.5rem 3.6rem;
@@ -130,7 +128,7 @@
     border: 1px solid var(--brass);
     outline: 1px solid var(--rule);
     outline-offset: 6px;
-    padding: 2.6rem 2.4rem 2.2rem;
+    padding: 2.6rem 2.4rem 2.4rem;
     box-shadow: 0 20px 50px rgba(0,0,0,0.45);
   }
 
@@ -153,7 +151,7 @@
     gap: 2.6rem;
   }
 
-  /* ---- station clock: cream face, brass rim, keeps the visitor's local time ---- */
+  /* ---- station clock: cream face, brass rim, keeps Chicago time ---- */
   .clock {
     flex-shrink: 0;
     width: 168px;
@@ -182,12 +180,6 @@
   .clock .pin    { fill: var(--oxblood); }
   .clock .pin-c  { fill: var(--brass-lt); }
 
-  .banner-text .motto {
-    font-size: 0.74rem;
-    color: var(--brass);
-    margin-bottom: 0.7rem;
-  }
-
   .banner-text h1 {
     font-size: clamp(2rem, 4.6vw, 3rem);
     font-weight: 400;
@@ -198,140 +190,50 @@
   }
 
   .banner-text .role {
-    font-style: italic;
-    font-size: 1.1rem;
-    color: var(--cream-soft);
-  }
-
-  .titlepage-quote {
-    position: relative;
-    max-width: 760px;
-    margin: 2.2rem auto 0;
-    padding: 2rem 1rem 0;
-    border-top: 1px solid var(--rule);
-    font-family: "Lora", Georgia, serif;
-    font-weight: 400;
-    font-style: italic;
-    font-size: 1.18rem;
-    line-height: 1.65;
-    color: var(--cream);
-    text-align: center;
-  }
-
-  /* a small brass diamond sits on the rule above the quote */
-  .titlepage-quote::before {
-    content: "\25C6";
-    position: absolute;
-    top: -0.62rem;
-    left: 50%;
-    transform: translateX(-50%);
-    padding: 0 0.7rem;
-    background: rgb(24,32,41);
-    color: var(--brass);
-    font-style: normal;
     font-size: 0.8rem;
-  }
-
-  .titlepage-quote span {
-    display: block;
-    margin-top: 0.9rem;
-    font-family: "Jost", "Futura", "Century Gothic", sans-serif;
-    font-style: normal;
-    font-size: 0.72rem;
-    text-transform: uppercase;
-    letter-spacing: 0.24em;
     color: var(--brass);
+    margin-bottom: 1.1rem;
   }
 
-  /* ================= ROUTE NAV (a transit line with four stops) ================= */
-  .route {
-    background: var(--night);
-    padding: 2.2rem 1.5rem 2.6rem;
-  }
-
-  .route-inner {
-    max-width: 720px;
-    margin: 0 auto;
-  }
-
-  .route-heading {
-    text-align: center;
-    font-size: 0.7rem;
-    color: var(--brass);
-    margin-bottom: 1.4rem;
-  }
-
-  .route-list {
-    list-style: none;
+  .banner-text .lede {
     margin: 0;
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--rule);
+    font-style: italic;
+    font-size: 1.12rem;
+    line-height: 1.6;
+    color: var(--cream);
+    max-width: 34em;
+  }
+
+  /* ================= NAV ================= */
+  .site-nav {
+    background: var(--night);
+    padding: 1.6rem 1.5rem;
+  }
+
+  .site-nav ul {
+    list-style: none;
+    margin: 0 auto;
     padding: 0;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    position: relative;
-  }
-
-  /* the track, running from the first stop to the last */
-  .route-list::before {
-    content: "";
-    position: absolute;
-    top: 9px;
-    left: 12.5%;
-    right: 12.5%;
-    height: 4px;
-    background: var(--oxblood);
-    border-top: 1px solid rgba(255,255,255,0.06);
-  }
-
-  .route-list li { position: relative; text-align: center; }
-
-  .route-list a {
+    max-width: 720px;
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.7rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem 2.4rem;
+    font-size: 0.74rem;
+  }
+
+  .site-nav a {
     text-decoration: none;
     color: var(--cream-soft);
+    padding-bottom: 0.25rem;
+    border-bottom: 1px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
   }
 
-  .route-list .stop {
-    width: 22px;
-    height: 22px;
-    border-radius: 50%;
-    background: var(--night);
-    border: 4px solid var(--cream-soft);
-    position: relative;
-    z-index: 1;
-    transition: border-color 0.2s ease;
-  }
-
-  .route-list .label {
-    font-family: "Breamcatcher", Georgia, serif;
-    font-weight: 400;
-    font-size: 1rem;
-    line-height: 1.25;
-  }
-
-  .route-list .num {
-    display: block;
-    font-family: "Jost", "Futura", "Century Gothic", sans-serif;
-    font-size: 0.66rem;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: var(--brass);
-    margin-top: 0.2rem;
-  }
-
-  .route-list a:hover { color: var(--cream); }
-  .route-list a:hover .stop { border-color: var(--brass-lt); }
-
-  /* you are here: the stop lights up in brass */
-  .route-list a.current { color: var(--cream); }
-
-  .route-list a.current .stop {
-    background: var(--brass-lt);
-    border-color: var(--brass);
-    box-shadow: 0 0 0 4px var(--night), 0 0 0 5px var(--brass), 0 0 14px rgba(224,189,126,0.5);
-  }
+  .site-nav a:hover { color: var(--cream); border-bottom-color: var(--rule); }
+  .site-nav a[aria-current="page"] { color: var(--brass-lt); border-bottom-color: var(--brass); }
 
   /* ================= PAGE CONTENT ================= */
   main {
@@ -342,24 +244,10 @@
     padding: 3.6rem 2.6rem 1.2rem;
   }
 
-  .folio {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    font-size: 0.68rem;
-    color: var(--brass);
-    margin-bottom: 0.5rem;
-  }
-
-  /* sections are separated by a short length of track: two brass rails over wooden ties */
-  .track {
-    height: 16px;
-    margin: 3.2rem 0;
-    background:
-      linear-gradient(var(--brass), var(--brass)) 0 3px / 100% 2px no-repeat,
-      linear-gradient(var(--brass), var(--brass)) 0 11px / 100% 2px no-repeat,
-      repeating-linear-gradient(90deg, #4a3a28 0 6px, transparent 6px 22px) 0 0 / 100% 16px no-repeat;
-    opacity: 0.75;
+  section + section {
+    margin-top: 3rem;
+    padding-top: 2.6rem;
+    border-top: 1px solid var(--rule);
   }
 
   section h2 {
@@ -383,112 +271,22 @@
 
   section p { margin: 0 0 1.15rem; }
 
-  /* ================= DEPARTURE BOARD ================= */
-  .board {
-    margin: 2.2rem 0 0.4rem;
-    background: var(--board);
-    border: 1px solid #000;
-    box-shadow: 0 0 0 4px var(--night-3), 0 0 0 5px var(--rule), inset 0 2px 10px rgba(0,0,0,0.8);
-    padding: 1rem 1rem 0.9rem;
-  }
-
-  .board-title {
-    display: flex;
-    justify-content: space-between;
-    font-size: 0.68rem;
-    color: var(--brass);
-    padding-bottom: 0.6rem;
-    margin-bottom: 0.4rem;
-    border-bottom: 1px solid #222a33;
-  }
-
-  .board-row {
-    display: grid;
-    grid-template-columns: 3.4rem 1fr auto;
-    gap: 0.8rem;
-    align-items: center;
-    padding: 0.35rem 0;
-  }
-
-  /* split-flap tiles: each word sits on dark tiles with a hinge line through the middle */
-  .flap {
-    display: inline-block;
-    font-family: "Jost", "Futura", "Century Gothic", sans-serif;
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    font-size: 0.82rem;
-    line-height: 1;
-    color: #f2e6c4;
-    padding: 0.38rem 0.45rem;
-    border-radius: 2px;
-    background:
-      linear-gradient(transparent calc(50% - 0.5px), #000 calc(50% - 0.5px) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
-      linear-gradient(#262d36, #1b2128 50%, #20262e 50%, #171c22);
-  }
-
-  .board-row .time { color: var(--brass-lt); text-align: center; }
-
-  .board-row .status {
-    font-family: "Jost", "Futura", "Century Gothic", sans-serif;
-    font-size: 0.66rem;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: #7fb08f;
-  }
-
-  .board-row .status.boarding { color: var(--brass-lt); }
-
-  /* ================= CONTACT (set as a ticket) ================= */
-  .ticket {
-    position: relative;
-    background: var(--night-3);
-    border: 1px solid var(--rule);
-    padding: 0.4rem 1.4rem;
-  }
-
-  /* punched notches on either side */
-  .ticket::before,
-  .ticket::after {
-    content: "";
-    position: absolute;
-    top: 50%;
-    width: 18px;
-    height: 18px;
-    margin-top: -9px;
-    border-radius: 50%;
-    background: var(--night-2);
-    border: 1px solid var(--rule);
-  }
-  .ticket::before { left: -10px; }
-  .ticket::after  { right: -10px; }
-
-  .ticket-head {
-    display: flex;
-    justify-content: space-between;
-    font-size: 0.64rem;
-    color: var(--brass);
-    padding: 0.7rem 0 0.6rem;
-    border-bottom: 1px dashed var(--rule);
-  }
-
-  .colophon {
+  /* ================= CONTACT ================= */
+  .contact {
     list-style: none;
-    margin: 0;
+    margin: 0 0 1.6rem;
     padding: 0;
   }
 
-  .colophon li {
+  .contact li {
     display: grid;
     grid-template-columns: 100px 1fr;
     gap: 1rem;
-    padding: 0.8rem 0;
+    padding: 0.6rem 0;
     align-items: baseline;
   }
 
-  .colophon li + li { border-top: 1px dashed var(--rule); }
-
-  .colophon .k {
+  .contact .k {
     font-family: "Jost", "Futura", "Century Gothic", sans-serif;
     text-transform: uppercase;
     letter-spacing: 0.16em;
@@ -496,13 +294,30 @@
     color: var(--cream-soft);
   }
 
-  .colophon a {
+  .contact a {
     text-decoration: none;
     border-bottom: 1px solid var(--brass);
     overflow-wrap: anywhere;
   }
 
-  .colophon a:hover { color: var(--brass-lt); }
+  .contact a:hover { color: var(--brass-lt); }
+
+  .reveal {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: none;
+    border-bottom: 1px dashed var(--brass);
+    padding: 0;
+    cursor: pointer;
+  }
+
+  .reveal:hover { color: var(--brass-lt); }
+
+  .reveal:focus-visible {
+    outline: 2px solid var(--brass-lt);
+    outline-offset: 3px;
+  }
 
   footer {
     max-width: 640px;
@@ -511,14 +326,7 @@
     text-align: center;
     font-size: 0.66rem;
     color: var(--cream-soft);
-    padding: 2.4rem 1.5rem 2.8rem;
-  }
-
-  footer .all-aboard {
-    display: block;
-    margin-top: 0.5rem;
-    color: var(--brass);
-    letter-spacing: 0.4em;
+    padding: 2rem 1.5rem 2.4rem;
   }
 
   @media (max-width: 640px) {
@@ -526,29 +334,14 @@
     .plaque { padding: 2.2rem 1.3rem 1.8rem; }
     .banner { flex-direction: column; text-align: center; gap: 1.6rem; }
     .clock { width: 140px; height: 140px; }
-    .titlepage-quote { font-size: 1.15rem; padding: 1.8rem 0.2rem 0; }
-
-    /* the line turns vertical on small screens */
-    .route-inner { max-width: 300px; }
-    .route-list { grid-template-columns: 1fr; gap: 1.1rem; }
-    .route-list::before {
-      top: 11px; bottom: 11px;
-      left: 9px; right: auto;
-      width: 4px; height: auto;
-    }
-    .route-list li { text-align: left; }
-    .route-list a { flex-direction: row; gap: 1rem; }
-    .route-list .num { display: inline; margin: 0 0 0 0.5rem; }
+    .banner-text .lede { margin: 0 auto; }
+    .site-nav ul { gap: 0.6rem 1.6rem; }
   }
 
   @media (max-width: 560px) {
     main { padding: 2.8rem 1.4rem 1rem; }
     footer { margin-bottom: 0; }
-    .colophon li { grid-template-columns: 80px 1fr; gap: 0.6rem; }
-    .board { padding: 0.8rem 0.6rem; }
-    .board-row { grid-template-columns: 3rem 1fr; }
-    .board-row .status { grid-column: 2; margin-top: -0.1rem; }
-    .flap { font-size: 0.72rem; }
+    .contact li { grid-template-columns: 80px 1fr; gap: 0.6rem; }
   }
 </style>
 </head>
@@ -557,7 +350,7 @@
   <header class="titlepage">
     <div class="plaque">
       <div class="banner">
-        <svg class="clock" viewBox="0 0 200 200" role="img" aria-label="Station clock">
+        <svg class="clock" viewBox="0 0 200 200" role="img" aria-label="Station clock showing the current time in Chicago">
           <circle class="rim" cx="100" cy="100" r="98"/>
           <circle class="rim-in" cx="100" cy="100" r="90"/>
           <circle class="face" cx="100" cy="100" r="86"/>
@@ -572,73 +365,39 @@
         </svg>
         <div class="banner-text">
           <h1 class="display">Nessa Vahedian Khezerlou</h1>
-          <div class="role">Academic Librarian, Chicagoland</div>
+          <div class="role sign">Instruction Librarian &amp; Learning Designer</div>
+          <p class="lede">Curious about people, particular about design. I build lessons, self-paced modules, and the occasional chatbot that help people find, judge, and use information.</p>
         </div>
-      </div>
-      <div class="titlepage-quote">
-        "To ask why we need libraries at all, when there is so much information available elsewhere, is about as sensible as asking if roadmaps are necessary now that there are so very many roads."
-        <span>— Jon Bing</span>
       </div>
     </div>
   </header>
 
-  <nav class="route" aria-label="Site navigation">
-    <div class="route-inner">
-      <div class="route-heading sign">Route &middot; All Stops</div>
-      <ol class="route-list">
-        <li><a class="current" href="index.html" aria-current="page"><span class="stop"></span><span class="label">Home<span class="num">i</span></span></a></li>
-        <li><a href="cv.html"><span class="stop"></span><span class="label">Curriculum Vitae<span class="num">ii</span></span></a></li>
-        <li><a href="portfolio.html"><span class="stop"></span><span class="label">Portfolio<span class="num">iii</span></span></a></li>
-        <li><a href="chatbot.html"><span class="stop"></span><span class="label">Behind the Chatbot<span class="num">iv</span></span></a></li>
-      </ol>
-    </div>
+  <nav class="site-nav sign" aria-label="Site navigation">
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="cv.html">Curriculum Vitae</a></li>
+      <li><a href="chatbot.html">Behind the Chatbot</a></li>
+    </ul>
   </nav>
 
   <main>
     <section>
-      <div class="folio sign"><span>Stop i</span><span>About</span></div>
       <h2>About</h2>
-      <p class="drop-cap">Nessa Vahedian is an adjunct librarian at the College of DuPage and Joliet Junior College where she designs active learning experiences both in and out of the classroom. She holds and MLIS from the University of Wisconsin-Madison and is currently pursuing at Ms. Ed. in Educational Technology from Northern Illinois University. Happiest working directly with students and faculty, she encourages curiosity and skepticism over cynicism.
-</p>
-      <p>Outside the library, Nessa is an unapologetically extroverted Midwest traveller. She has three furbabies: Istanbul (“Stan”), a Maine Coon, Tabriz, a crabby tabby, and NOLA a very catlike dog. She’s also a regular on the Wise Quacks trivia team.
-</p>
-
-      <div class="board" role="table" aria-label="Areas of focus">
-        <div class="board-title sign" role="row"><span role="columnheader">Departures</span><span role="columnheader">Status</span></div>
-        <div class="board-row" role="row">
-          <span class="flap time" role="cell">I</span>
-          <span role="cell"><span class="flap">Information Literacy</span></span>
-          <span class="status" role="cell">On Time</span>
-        </div>
-        <div class="board-row" role="row">
-          <span class="flap time" role="cell">II</span>
-          <span role="cell"><span class="flap">AI Literacy</span></span>
-          <span class="status boarding" role="cell">Now Boarding</span>
-        </div>
-        <div class="board-row" role="row">
-          <span class="flap time" role="cell">III</span>
-          <span role="cell"><span class="flap">Active Learning</span></span>
-          <span class="status" role="cell">On Time</span>
-        </div>
-      </div>
+      <p class="drop-cap">Nessa Vahedian Khezerlou is a reference and instruction librarian at the College of DuPage and Joliet Junior College. Her research interests include AI literacy, the information landscape, and asynchronous learning. She holds an MLIS from the University of Wisconsin–Madison and is pursuing an M.S.Ed. in Instructional Technology at Northern Illinois University.</p>
+      <p>Outside the library, Nessa is a Midwest traveler who names her pets after cities: Istanbul (“Stan”), a Maine Coon; Tabriz, a crabby tabby; and NOLA, a very catlike dog. She’s also a regular on the Wise Quacks trivia team.</p>
     </section>
 
-    <div class="track" aria-hidden="true"></div>
-
     <section>
-      <div class="folio sign"><span>Terminus</span><span>Contact</span></div>
       <h2>Contact</h2>
-      <div class="ticket">
-        <div class="ticket-head sign"><span>Correspondence &middot; Admit One</span><span>No. 000451</span></div>
-        <ul class="colophon">
-          <li><span class="k">Post</span><a href="mailto:nessavahedian@gmail.com">nessavahedian@gmail.com</a></li>
-          <li><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/nessavahedian/" target="_blank" rel="noopener">linkedin.com/in/nessavahedian</a></li>
-        </ul>
-      </div>
+      <ul class="contact">
+        <li><span class="k">Email</span><button type="button" id="email-reveal" class="reveal" data-u="nessavahedian" data-d="gmail.com">Show email address</button></li>
+        <li><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/nessavahedian/" target="_blank" rel="noopener">linkedin.com/in/nessavahedian</a></li>
+      </ul>
     </section>
   </main>
 
-  <footer class="sign">Issued to Nessa Vahedian Khezerlou &middot; MMXXVI<span class="all-aboard">&#10022; All Aboard &#10022;</span></footer>
+  <footer class="sign">&copy; 2026 Nessa Vahedian Khezerlou</footer>
 
 <script>
   /* draws the clock's minute and hour ticks, then keeps the hands on Chicago time */
@@ -683,6 +442,20 @@
 
     tick();
     setInterval(tick, 1000);
+  })();
+
+  /* the email address stays hidden until someone clicks; then it appears as a normal, copyable mailto link */
+  (function () {
+    var b = document.getElementById("email-reveal");
+    if (!b) return;
+    b.addEventListener("click", function () {
+      var addr = b.dataset.u + "@" + b.dataset.d;
+      var a = document.createElement("a");
+      a.href = "mailto:" + addr;
+      a.textContent = addr;
+      b.replaceWith(a);
+      a.focus();
+    });
   })();
 </script>
 
